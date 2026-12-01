@@ -1,0 +1,803 @@
+{
+	"AssetInfoVersion": 2,
+	"ShaderCodeToAssets": [
+		{
+			"ShaderMapHash": "4168F8003B75E4AB017E5C1875A85A01E61FAE2C",
+			"Assets": [
+				"/Engine/EngineMaterials/RemoveSurfaceMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "18E45B03E73F9C7E07FD65264C9F9845D9F0C981",
+			"Assets": [
+				"/Engine/VREditor/TransformGizmo/TranslucentTransformGizmoMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "E5878B038FCE8DD61F2308872BAC46826A775652",
+			"Assets": [
+				"/Engine/VREditor/TransformGizmo/TransformGizmoMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "45AD9E03FE35E603596BDE11A7535827AED49B96",
+			"Assets": [
+				"/Engine/EngineSky/VolumetricClouds/m_SimpleVolumetricCloud"
+			]
+		},
+		{
+			"ShaderMapHash": "789BA1045D82485276278EBF337D063704FA134A",
+			"Assets": [
+				"/InterchangeAssets/gltf/MaterialInstances/MI_ClearCoat_Mask"
+			]
+		},
+		{
+			"ShaderMapHash": "FECCE7048F26BBB0E2B904460C886C4DBC33861D",
+			"Assets": [
+				"/Engine/EngineDebugMaterials/M_VolumeRenderSphereTracePP"
+			]
+		},
+		{
+			"ShaderMapHash": "74EE9706FD495B175B5AB5428C5CB5F198963A7D",
+			"Assets": [
+				"/SpeedTreeImporter/SpeedTree9/SpeedTreeBillboardMaster"
+			]
+		},
+		{
+			"ShaderMapHash": "C6044D09A7330EE0F915A48FFFDF88706A1B4F47",
+			"Assets": [
+				"/Game/StarterContent/Materials/M_Plastic"
+			]
+		},
+		{
+			"ShaderMapHash": "44031A0C4C697065676F80D86C03C1D35487765B",
+			"Assets": [
+				"/Game/FirstPerson/GradingSystem/Ref1_Mat",
+				"/Game/FirstPerson/GradingSystem/Ref2_Mat",
+				"/Game/FirstPerson/GradingSystem/Ref3_Mat",
+				"/Game/FirstPerson/GradingSystem/Ref4_Mat",
+				"/Game/FirstPerson/GradingSystem/Ref5_Mat"
+			]
+		},
+		{
+			"ShaderMapHash": "76E8180DDFF57B65DB36A20264BA4F799DA4905F",
+			"Assets": [
+				"/Engine/EngineMaterials/Widget3DPassThrough_Masked"
+			]
+		},
+		{
+			"ShaderMapHash": "0495BD0E30588BBC599614FF632B7D89DD61130B",
+			"Assets": [
+				"/Engine/EngineMaterials/DefaultPostProcessMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "39DBD30FAD7133979BE39B1FBE54BDCD225EC240",
+			"Assets": [
+				"/CameraCalibrationCore/Materials/M_DefaultOddSquare"
+			]
+		},
+		{
+			"ShaderMapHash": "C6F43F14B6B8C2F23978AB2D5E84870D357C3DA9",
+			"Assets": [
+				"/InterchangeAssets/gltf/M_SpecularGlossiness"
+			]
+		},
+		{
+			"ShaderMapHash": "3EA2E7154DD756EBE262E4F56A08E2A16CF9D06D",
+			"Assets": [
+				"/Game/FirstPerson/Scenery/Wall_Mat"
+			]
+		},
+		{
+			"ShaderMapHash": "6DE1EA166A7159D37B9F2EAEA17D3F886249B916",
+			"Assets": [
+				"/InterchangeAssets/gltf/MaterialInstances/MI_Unlit_Blend"
+			]
+		},
+		{
+			"ShaderMapHash": "90F78F1759AFDD65FB254BD17ADC804026484ABC",
+			"Assets": [
+				"/Game/FirstPerson/Scenery/Sign09_Mat"
+			]
+		},
+		{
+			"ShaderMapHash": "16BD911CB621F1AC8C6F97DF2A38D0F3AA3A447A",
+			"Assets": [
+				"/Engine/EngineMaterials/DefaultLightFunctionMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "EFF084210FB9D8567993D358C7836B66A25B5041",
+			"Assets": [
+				"/Engine/EngineMaterials/Widget3DPassThrough_Opaque"
+			]
+		},
+		{
+			"ShaderMapHash": "F0F0CD2744070A692E7FA295CFC6331B259E59AD",
+			"Assets": [
+				"/Engine/EditorMaterials/Dataflow/DataflowTwoSidedVertexMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "40B680299923F160AA9140E161C318DF422D90A4",
+			"Assets": [
+				"/InterchangeAssets/gltf/MaterialInstances/MI_ClearCoat_Blend_DS"
+			]
+		},
+		{
+			"ShaderMapHash": "72FAA429551606B6F38CA2069C44AB893DE6856E",
+			"Assets": [
+				"/Engine/EngineMaterials/Widget3DPassThrough_Opaque_OneSided"
+			]
+		},
+		{
+			"ShaderMapHash": "11480B2ADAE682C35BF1238EF838980823F884F3",
+			"Assets": [
+				"/InterchangeAssets/gltf/M_Default"
+			]
+		},
+		{
+			"ShaderMapHash": "C640F22A438A1EDFB5FA3D05AAA83A9CDAF0BDC1",
+			"Assets": [
+				"/Engine/BasicShapes/BasicShapeMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "0C15732BCF0D862AA56B9F1781BA7A9E6F203431",
+			"Assets": [
+				"/ControlRig/Controls/ControlRigGizmoMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "3DD6722D9EA5C7395EC0C9E94D95F5E341C2AF2D",
+			"Assets": [
+				"/InterchangeAssets/gltf/MaterialInstances/MI_Default_Blend_DS"
+			]
+		},
+		{
+			"ShaderMapHash": "A839D62D9FC9B4FE07E7610D035AEBB8A289366E",
+			"Assets": [
+				"/Game/FirstPerson/FinishedPlate/M_FinalDish"
+			]
+		},
+		{
+			"ShaderMapHash": "139B5A2EC93593408922C4F73D34F516FE8C71E8",
+			"Assets": [
+				"/InterchangeAssets/gltf/MaterialInstances/MI_ClearCoat_Mask_DS"
+			]
+		},
+		{
+			"ShaderMapHash": "D93BF72F4A3C5596D2AC1D3E4345AAEC21835A44",
+			"Assets": [
+				"/CameraCalibrationCore/Materials/M_DefaultEvenSquare"
+			]
+		},
+		{
+			"ShaderMapHash": "219ED03122D2C439E9A08453D6943590B3FC2A6E",
+			"Assets": [
+				"/Engine/EditorLandscapeResources/LandscapeLayerUsageMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "613E3A3272CBFBFBD25CAE8C0F12BCBAFFD8A54B",
+			"Assets": [
+				"/InterchangeAssets/gltf/MaterialInstances/MI_SpecularGlossiness_Blend"
+			]
+		},
+		{
+			"ShaderMapHash": "AAAD1934FA3671D93C6DCCE34E670C2E1CF2B8EF",
+			"Assets": [
+				"/InterchangeAssets/gltf/MaterialInstances/MI_Unlit_Mask_DS"
+			]
+		},
+		{
+			"ShaderMapHash": "8E0F5C36AFBD6C04A595E1CCF0037C107D905859",
+			"Assets": [
+				"/Game/FirstPerson/Scenery/Ceiling_Mat"
+			]
+		},
+		{
+			"ShaderMapHash": "0511123B3A97AD0081205FA3B2FF26FCCBAAB7F6",
+			"Assets": [
+				"/Engine/EngineMaterials/DefaultTextMaterialTranslucent"
+			]
+		},
+		{
+			"ShaderMapHash": "77671D3BFC34E0C6C229AAA0C9975493F84A8118",
+			"Assets": [
+				"/Game/Weapons/GrenadeLauncher/Materials/M_ProjectileBullet1"
+			]
+		},
+		{
+			"ShaderMapHash": "D572BD3C334FD34A4DC586399111FFF32C288ECB",
+			"Assets": [
+				"/Game/StarterContent/Materials/M_Metal_Gold"
+			]
+		},
+		{
+			"ShaderMapHash": "01B2CA3C3229560B18F0468B1801C4708EDB63BE",
+			"Assets": [
+				"/Engine/VREditor/TransformGizmo/Xray"
+			]
+		},
+		{
+			"ShaderMapHash": "E1FFCD40E7FDE76A37B81675E326004B79924AD9",
+			"Assets": [
+				"/Game/FirstPerson/Scenery/Ground_Mat"
+			]
+		},
+		{
+			"ShaderMapHash": "D0D32841621CD3113975367B523CDA42AA9620CD",
+			"Assets": [
+				"/HairStrands/Materials/HairDefaultMaterial",
+				"/HairStrands/Materials/HairMeshesDefaultMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "84EFFB41EB2A49DCA119EEB05E5A66320F573C50",
+			"Assets": [
+				"/InterchangeAssets/gltf/MaterialInstances/MI_Sheen_Opaque_DS"
+			]
+		},
+		{
+			"ShaderMapHash": "30000A455ABFCDC00C20FF127B2136B3CF53A8E3",
+			"Assets": [
+				"/DeformerGraph/Deformers/DG_LinearBlendSkin_Morph_Cloth_RecomputeNormals"
+			]
+		},
+		{
+			"ShaderMapHash": "430FAD453BBE873608C7F411F0EA7B5A1234923A",
+			"Assets": [
+				"/Game/FirstPerson/FinishedPlate/M_FinalRT",
+				"/Game/FirstPerson/FinishedPlate/M_FinalRTExport",
+				"/Game/FirstPerson/GradingSystem/M_GradeDownsampler",
+				"/Game/FirstPerson/OldGS/M_Debug",
+				"/Game/FirstPerson/OldGS/M_Debug1",
+				"/Game/FirstPerson/OldGS/M_GradeCompress"
+			]
+		},
+		{
+			"ShaderMapHash": "60810447DD7D67BFD8EC2FEC6E623005A3897B7F",
+			"Assets": [
+				"/Engine/EngineDebugMaterials/M_SimpleUnlitTranslucent"
+			]
+		},
+		{
+			"ShaderMapHash": "395CDE4744C63F3E2AB89324D52B029724F3AFAD",
+			"Assets": [
+				"/InterchangeAssets/gltf/MaterialInstances/MI_Default_Blend"
+			]
+		},
+		{
+			"ShaderMapHash": "00D86C4C9685C94F6C9B78C7EEE269DCE7CB0D15",
+			"Assets": [
+				"/Game/FirstPerson/FinishedPlate/M_FinalDishUI",
+				"/Game/FirstPerson/GradingSystem/Background_Mat1"
+			]
+		},
+		{
+			"ShaderMapHash": "9986D84EA52E3FA376ADC3B5397F209599E7C5A2",
+			"Assets": [
+				"/InterchangeAssets/gltf/MaterialInstances/MI_Sheen_Blend"
+			]
+		},
+		{
+			"ShaderMapHash": "A7832254D03C9E893008251EAC33EEA4938ACD74",
+			"Assets": [
+				"/Game/StarterContent/Materials/M_Wood_Pine"
+			]
+		},
+		{
+			"ShaderMapHash": "08618754A3E0285EFFB9F5A6531684C56301EE46",
+			"Assets": [
+				"/Engine/EditorMaterials/Dataflow/DataflowVertexMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "97E350581F979A788BA45C556886C97CD3FB81B6",
+			"Assets": [
+				"/InterchangeAssets/gltf/MaterialInstances/MI_SpecularGlossiness_Blend_DS"
+			]
+		},
+		{
+			"ShaderMapHash": "9DADE258E7CD08597074CF7CA24842F4DADE8C95",
+			"Assets": [
+				"/DeformerGraph/Deformers/DG_LinearBlendSkin_Morph_Cloth_RecomputeNormals"
+			]
+		},
+		{
+			"ShaderMapHash": "5C96F6589ED987D26DFA730EE00A1282A3B64194",
+			"Assets": [
+				"/Engine/EngineDebugMaterials/DebugMeshMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "3004225930F1B43732252D91D725B3DB12A1E8F2",
+			"Assets": [
+				"/SpeedTreeImporter/SpeedTree9/SpeedTreeMaster"
+			]
+		},
+		{
+			"ShaderMapHash": "3EB4165B1E919CCAAC6E9DC90BFFDA038FCDE544",
+			"Assets": [
+				"/InterchangeAssets/gltf/MaterialInstances/MI_Unlit_Opaque_DS"
+			]
+		},
+		{
+			"ShaderMapHash": "89B8BD5EFF6166CD459A71EABA925BF6F644315D",
+			"Assets": [
+				"/Engine/EngineMaterials/PPM_DefaultCalibrationGrayscale"
+			]
+		},
+		{
+			"ShaderMapHash": "1CC22B65F34172BFEADCFF2B5D1B1B0F257197E8",
+			"Assets": [
+				"/Engine/EditorLandscapeResources/MaskBrushMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "4723C16897117A96C64756EA0381065D030F47C3",
+			"Assets": [
+				"/Engine/EngineMaterials/WorldGridMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "3EF87E6E89BC35B4EABB56C5207AF209F8CAB009",
+			"Assets": [
+				"/InterchangeAssets/gltf/MaterialInstances/MI_Sheen_Mask_DS"
+			]
+		},
+		{
+			"ShaderMapHash": "FA218F6E0B32739C8B0102F60DAE4DAD09EB29EF",
+			"Assets": [
+				"/InterchangeAssets/gltf/MaterialInstances/MI_Unlit_Mask"
+			]
+		},
+		{
+			"ShaderMapHash": "C7C413703C42C4ED8705690F6ACE525A346C5FAC",
+			"Assets": [
+				"/Engine/TemplateResources/M_Template_Master"
+			]
+		},
+		{
+			"ShaderMapHash": "2E7F9D739ACF544EAB2507865AA56380B00FCC54",
+			"Assets": [
+				"/Engine/EngineDebugMaterials/DebugEditorMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "54BED275F11DB33174BBEF9052249FF9147D0307",
+			"Assets": [
+				"/Engine/EditorLandscapeResources/SelectBrushMaterial_SelectedRegion"
+			]
+		},
+		{
+			"ShaderMapHash": "504FFF764499DCCA630268E55244A96CDD997939",
+			"Assets": [
+				"/Game/FirstPerson/Effects/Happiness_Mat",
+				"/Game/FirstPerson/FoodPaint/Carrot_Mat",
+				"/Game/FirstPerson/FoodPaint/Food_Mat",
+				"/Game/FirstPerson/FoodPaint/Meat_Mat",
+				"/Game/FirstPerson/FoodPaint/Potato_Mat",
+				"/Game/FirstPerson/FoodPaint/veggie_Mat"
+			]
+		},
+		{
+			"ShaderMapHash": "A3DB037A2BE6E67C015E5834F82731C90C7DAD3A",
+			"Assets": [
+				"/Engine/EditorMaterials/PhAT_UnselectedMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "F1C8AD7CBD3256657D53FBCC32914D0822DDFEF0",
+			"Assets": [
+				"/Game/FirstPerson/Scenery/Metal_Mat"
+			]
+		},
+		{
+			"ShaderMapHash": "9496277E3D2A999E1E9CC1BC761D147401BAD730",
+			"Assets": [
+				"/Engine/EditorLandscapeResources/SplineEditorMeshMat"
+			]
+		},
+		{
+			"ShaderMapHash": "7C61E28001615FD11A67773FE56CDD40D4B14477",
+			"Assets": [
+				"/InterchangeAssets/gltf/M_ClearCoat"
+			]
+		},
+		{
+			"ShaderMapHash": "B12C0B82B5452F2C5B7CE2F1E1AC8FE20F507A47",
+			"Assets": [
+				"/Engine/EngineMaterials/FlattenMaterial_VT"
+			]
+		},
+		{
+			"ShaderMapHash": "660D9A85FD820EA6BB11CBFE65C1565B7523B70C",
+			"Assets": [
+				"/Engine/EditorLandscapeResources/ColorMaskBrushMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "698C0B89061500AAA83920AC959E683068BCA579",
+			"Assets": [
+				"/Engine/EditorLandscapeResources/LayerVisMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "B1396D89FA4DD7D8C8A1F650A42621B2B16C9186",
+			"Assets": [
+				"/DeformerGraph/Deformers/DG_LinearBlendSkin_Morph_Cloth"
+			]
+		},
+		{
+			"ShaderMapHash": "2A1B098C7A949107517A46AC866B7FB2FE9F4F47",
+			"Assets": [
+				"/Engine/EngineMaterials/NaniteHiddenSectionMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "E440098F70B2AC692DFEFB66B58B0B853EB003B9",
+			"Assets": [
+				"/HairStrands/Materials/HairCardsDefaultMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "5F10978FD11142386B3F9C7384F48C4BE8CB6D46",
+			"Assets": [
+				"/Engine/EditorMaterials/PreviewShadowIndicatorMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "C6D8229135D7A6617CBC97C99BCFF774F57A6FCA",
+			"Assets": [
+				"/InterchangeAssets/gltf/MaterialInstances/MI_SpecularGlossiness_Mask_DS"
+			]
+		},
+		{
+			"ShaderMapHash": "3250E598AA720BA5CF2A14AEE89F291FBB7D1B3E",
+			"Assets": [
+				"/Game/FirstPerson/FinishedPlate/M_Invisible"
+			]
+		},
+		{
+			"ShaderMapHash": "E4D7229B46219418146F0A203B8A909558A1BB16",
+			"Assets": [
+				"/ControlRig/M_Manip"
+			]
+		},
+		{
+			"ShaderMapHash": "0BFA099D498A20CB6B86673B91907DA1DFE3C53E",
+			"Assets": [
+				"/Paper2D/DefaultSpriteMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "5A27E09E7115F1F88302BC0E85556C1E8A87C31E",
+			"Assets": [
+				"/Game/Characters/Mannequins/Materials/M_Mannequin"
+			]
+		},
+		{
+			"ShaderMapHash": "DA77609F9851229506159E07F322764BBEF7DEAA",
+			"Assets": [
+				"/InterchangeAssets/gltf/MaterialInstances/MI_Default_Mask"
+			]
+		},
+		{
+			"ShaderMapHash": "5F14FFA0A8CEC2CE4A24F1C8633BC3777B454621",
+			"Assets": [
+				"/HairStrands/Materials/HairDebugMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "093447A1DAE9415F7D5CD5E67FB61EE9797874A2",
+			"Assets": [
+				"/InterchangeAssets/gltf/MaterialInstances/MI_Sheen_Blend_DS"
+			]
+		},
+		{
+			"ShaderMapHash": "01CB16A370AC08972AACA85A379BD765DA0EB79D",
+			"Assets": [
+				"/Engine/EditorMaterials/PhAT_NoCollisionMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "BE48EEA7399F1037B07697E0B0EDB3B4128AAAFA",
+			"Assets": [
+				"/Engine/EditorMaterials/Camera/CineMat"
+			]
+		},
+		{
+			"ShaderMapHash": "26F59EA84E8963E917153525C9DCAB43DFE279C4",
+			"Assets": [
+				"/Engine/EngineMaterials/Widget3DPassThrough_Masked_OneSided"
+			]
+		},
+		{
+			"ShaderMapHash": "5F833CAABD54503EBE154F8FDDE3C94B77F03981",
+			"Assets": [
+				"/Engine/EngineMaterials/Widget3DPassThrough_Translucent"
+			]
+		},
+		{
+			"ShaderMapHash": "27D7C0AA22294BD855481CDE543E43A388E97F46",
+			"Assets": [
+				"/Engine/EngineMaterials/DefaultMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "4C73DFAA773777EEABF28D2E979FB183FE301797",
+			"Assets": [
+				"/Engine/EngineMaterials/EmissiveMeshMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "1F5F48ADB0FC667459094281BB179AB8DCBEAA47",
+			"Assets": [
+				"/Engine/EngineMaterials/PhAT_JointLimitMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "21DAA6B46E41DBE29ACBF8C45E53EE4875889670",
+			"Assets": [
+				"/InterchangeAssets/gltf/MaterialInstances/MI_Default_Mask_DS"
+			]
+		},
+		{
+			"ShaderMapHash": "32B577B7FEF8223AE4F170B95CC4F8B9138BB24C",
+			"Assets": [
+				"/Game/FirstPerson/Scenery/MI_PROXY_Cube"
+			]
+		},
+		{
+			"ShaderMapHash": "1795D0B71B5030244BAF7DC05895D2B0BCF6A5C5",
+			"Assets": [
+				"/Engine/EngineMaterials/M_InvalidLightmapSettings"
+			]
+		},
+		{
+			"ShaderMapHash": "FC4AB9B92498E3BDA8579ECC781BF9144CFF333E",
+			"Assets": [
+				"/Engine/EditorLandscapeResources/LandscapeDirtyMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "2D29D1BFF1862F575D896203EB8B359687EB5006",
+			"Assets": [
+				"/Game/FirstPerson/FoodPaint/Brush"
+			]
+		},
+		{
+			"ShaderMapHash": "87E21BC0F0E057198BB7AF14D418DBAE88FEF4DA",
+			"Assets": [
+				"/ControlRig/Controls/ControlRigXRayMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "28C4D2C299AC190F842D3A607C673744CF6149E1",
+			"Assets": [
+				"/Engine/EngineMaterials/PPM_DefaultCalibrationColor"
+			]
+		},
+		{
+			"ShaderMapHash": "1F711FC8EADF621B5E71CBECAADA743849CFD4DE",
+			"Assets": [
+				"/Game/StarterContent/Materials/M_Glass"
+			]
+		},
+		{
+			"ShaderMapHash": "1B595FC8B3216994FF66451CC3F38A1E1EC257B2",
+			"Assets": [
+				"/Engine/EditorResources/FieldNodes/_Resources/DefaultTextMaterialOpaque"
+			]
+		},
+		{
+			"ShaderMapHash": "BB7537CA2BA5C3F15CE9AA23E3C64EC1382D65AA",
+			"Assets": [
+				"/InterchangeAssets/gltf/MaterialInstances/MI_Transmission_DS"
+			]
+		},
+		{
+			"ShaderMapHash": "7CBB43CBAD22FAB8B3964597CF85FFA5248C9C94",
+			"Assets": [
+				"/Engine/VREditor/TransformGizmo/Main"
+			]
+		},
+		{
+			"ShaderMapHash": "B6A055CB06ED5C3831119BFD229B273514494552",
+			"Assets": [
+				"/InterchangeAssets/gltf/M_Unlit"
+			]
+		},
+		{
+			"ShaderMapHash": "893723CD2F2B7CA4BC15C956705484FBC6546216",
+			"Assets": [
+				"/InterchangeAssets/gltf/MaterialInstances/MI_SpecularGlossiness_Mask"
+			]
+		},
+		{
+			"ShaderMapHash": "60DBABCE70A1B3A5D2448F80010D2D47CA1390B8",
+			"Assets": [
+				"/Engine/EditorMaterials/Dataflow/DataflowTwoSidedVertexMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "E871EDD0E2A0A41F75B42BE8430CFFAE1F0F1BF7",
+			"Assets": [
+				"/Game/FirstPerson/FoodPaint/close-up-texture-red-tomatoes_23-2149392428_Mat",
+				"/Game/FirstPerson/FoodPaint/Spinach_Mat"
+			]
+		},
+		{
+			"ShaderMapHash": "047E51D26154B1FD65B072E414B403749AF1E1A5",
+			"Assets": [
+				"/Engine/EngineMaterials/DefaultDeferredDecalMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "94C178D4206CA15FB790D0541FE207D40949859C",
+			"Assets": [
+				"/Engine/EngineSky/M_Sky_Panning_Clouds2"
+			]
+		},
+		{
+			"ShaderMapHash": "091A4DD58AC5498E28FCD166AD26ED20C228B031",
+			"Assets": [
+				"/Engine/VREditor/SnapGrid/SnapGridMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "4153D8D510936A9396B2B4E25D9038FF9A4FD106",
+			"Assets": [
+				"/Engine/EngineMaterials/FlattenMaterial_WS_Normal_VT"
+			]
+		},
+		{
+			"ShaderMapHash": "B524D4D639CEAEA974E37757B511FECCD634701F",
+			"Assets": [
+				"/Engine/EngineSky/M_SimpleSkyDome"
+			]
+		},
+		{
+			"ShaderMapHash": "917F59DB3D6713572A533ACBB936F5BA8A665BE3",
+			"Assets": [
+				"/InterchangeAssets/gltf/MaterialInstances/MI_Unlit_Blend_DS"
+			]
+		},
+		{
+			"ShaderMapHash": "3DD0FBDDAD61A7DE0E9D66E50E10F4AA4607D2F2",
+			"Assets": [
+				"/Game/FirstPerson/Blueprints/Plate_Mat",
+				"/Game/FirstPerson/Blueprints/Tray00_Mat",
+				"/Game/FirstPerson/FoodPaint/A9txH5SrmMravJGLeArQ_0S9A5344_Mat",
+				"/Game/FirstPerson/FoodPaint/k_2Farchive_2F7316724c222a866eb001b13dc88f0c0754795016_845d1c_landscape_Mat",
+				"/Game/FirstPerson/FoodPaint/Poster02_Mat",
+				"/Game/FirstPerson/FoodPaint/Smoking_Mat",
+				"/Game/FirstPerson/FoodPaint/Tray01_Mat",
+				"/Game/FirstPerson/OldGS/Resize1_Mat",
+				"/Game/FirstPerson/OldGS/Resize2_Mat",
+				"/Game/FirstPerson/OldGS/Resize3_Mat",
+				"/Game/FirstPerson/OldGS/Resize4_Mat",
+				"/Game/FirstPerson/OldGS/Resize5_Mat",
+				"/Game/FirstPerson/Scenery/Sign_Mat"
+			]
+		},
+		{
+			"ShaderMapHash": "818F1ADFBDFCC814B34E498940C5217C78336BB5",
+			"Assets": [
+				"/Engine/EngineMaterials/GizmoMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "E62634E08A1DF78FA01B9FF20F9F390F898E9483",
+			"Assets": [
+				"/Game/StarterContent/Materials/M_Wood_Oak"
+			]
+		},
+		{
+			"ShaderMapHash": "6A20D1E3784921D3F3CBC32B5D339DC018541DD1",
+			"Assets": [
+				"/InterchangeAssets/gltf/MaterialInstances/MI_Default_Opaque_DS"
+			]
+		},
+		{
+			"ShaderMapHash": "5A7209EA40195781C8B8BD6A3F713F69989D6753",
+			"Assets": [
+				"/Engine/EngineMaterials/FlattenMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "09BB15EEDA59098BB618BF46647E5476F3FB7366",
+			"Assets": [
+				"/InterchangeAssets/gltf/MaterialInstances/MI_ClearCoat_Opaque_DS"
+			]
+		},
+		{
+			"ShaderMapHash": "D981BEEE52FF26F5EE60F2927A122E5D68E4DC85",
+			"Assets": [
+				"/Game/FirstPerson/FoodPaint/Canvas"
+			]
+		},
+		{
+			"ShaderMapHash": "B3C1C7F26DE7069C18192B5089013BA15CA8C49B",
+			"Assets": [
+				"/InterchangeAssets/gltf/MaterialInstances/MI_SpecularGlossiness_Opaque_DS"
+			]
+		},
+		{
+			"ShaderMapHash": "F7E087F3288355792465A892F9F5B5BF5F9AA0E7",
+			"Assets": [
+				"/Engine/EditorLandscapeResources/SelectBrushMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "4A4245F4BB5F841C6E65836E5683FDCC32F32128",
+			"Assets": [
+				"/Engine/EngineMaterials/Widget3DPassThrough_Translucent_OneSided"
+			]
+		},
+		{
+			"ShaderMapHash": "07787BF4D13533FB3B00CAA70A1383EDCCF078B1",
+			"Assets": [
+				"/Game/FirstPerson/Scenery/Metal_Mat1"
+			]
+		},
+		{
+			"ShaderMapHash": "3A71E9F711B93CD495F499EB2F75CD78E3FA2919",
+			"Assets": [
+				"/Engine/EngineMaterials/DefaultTextMaterialOpaque"
+			]
+		},
+		{
+			"ShaderMapHash": "243085F897EA1C947D74070E0E85537A4BD621AD",
+			"Assets": [
+				"/Paper2D/OpaqueUnlitSpriteMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "4D9A69F9B2B14F0E945864A045B7FF32A21CFFC7",
+			"Assets": [
+				"/InterchangeAssets/gltf/M_Transmission"
+			]
+		},
+		{
+			"ShaderMapHash": "104060FCF1AA983EF9831D902AC400FB5D757A0B",
+			"Assets": [
+				"/InterchangeAssets/gltf/MaterialInstances/MI_Sheen_Mask"
+			]
+		},
+		{
+			"ShaderMapHash": "133232FFE8A1D16DB7F037153DDBDD6AEBDB7FA5",
+			"Assets": [
+				"/InterchangeAssets/gltf/MaterialInstances/MI_ClearCoat_Blend"
+			]
+		},
+		{
+			"ShaderMapHash": "54E038FF5A3E9C9061AA9EA4BDBE059C9BF19C36",
+			"Assets": [
+				"/Game/StarterContent/Materials/M_CobbleStone_Pebble"
+			]
+		},
+		{
+			"ShaderMapHash": "400E73FF30C09A7642AEF700B1049167F541E3A1",
+			"Assets": [
+				"/Game/FirstPerson/Blueprints/CanvasFoodDrawing_Mat",
+				"/Game/FirstPerson/FinishedPlate/fat_Mat",
+				"/Game/FirstPerson/FoodPaint/close-up-texture-carrots_23-2149392442_Mat",
+				"/Game/FirstPerson/FoodPaint/Menu_Mat",
+				"/Game/FirstPerson/Scenery/displayfood1_Mat",
+				"/Game/FirstPerson/Scenery/displayfood2_Mat",
+				"/Game/FirstPerson/Scenery/displayfood4_Mat",
+				"/Game/FirstPerson/Scenery/Door02_Mat"
+			]
+		},
+		{
+			"ShaderMapHash": "6D7EBCFF6F47FFCD25BBCD6730F9BC409FEACEC3",
+			"Assets": [
+				"/InterchangeAssets/gltf/M_Sheen"
+			]
+		}
+	]
+}
