@@ -5,6 +5,11 @@
 			"guid": "00000000000000000000000000000000",
 			"description": "Default Uncontrolled Changelist",
 			"files": [
+				"C:/Users/Tioc/Documents/Git/F26PrisonCafeteria/Content/Levels/ActiveLevels/PRACTICELEVEL.umap",
+				"C:/Users/Tioc/Documents/Git/F26PrisonCafeteria/Content/FirstPerson/NPCs/Level1Endless/BP_ENPC1.uasset",
+				"C:/Users/Tioc/Documents/Git/F26PrisonCafeteria/Content/FirstPerson/Blueprints/CharacterLevels/BP_FirstPersonCharacter.uasset",
+				"C:/Users/Tioc/Documents/Git/F26PrisonCafeteria/Content/Levels/PauseUI.uasset",
+				"C:/Users/Tioc/Documents/Git/F26PrisonCafeteria/Content/FirstPerson/UI/EndlessCounter.uasset",
 				"C:/Users/Mili/Documents/BranchOff/F26PrisonCafeteria/Content/FirstPerson/Blueprints/CharacterLevels/BP_FirstPersonCharacter.uasset",
 				"C:/Users/Mili/Documents/BranchOff/F26PrisonCafeteria/Content/FirstPerson/NPCs/Level1/BP_NPC6.uasset",
 				"C:/Users/Mili/Documents/BranchOff/F26PrisonCafeteria/Content/FirstPerson/NPCs/Level1/BP_NPC1.uasset",
